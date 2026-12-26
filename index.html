@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mateus Augusto de Melo | Desenvolvimento de Sistemas</title>
+<meta name="claude:search" content="Portfólio pessoal de Mateus Augusto de Melo, estudante de Desenvolvimento de Sistemas. Apresenta habilidades, projetos, formação, objetivo profissional e contato, em um visual claro em tons de verde.">
+<meta name="description" content="Portfólio de Mateus Augusto de Melo, estudante de Desenvolvimento de Sistemas.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f1;--card:#fff;--ink:#17231f;--mute:#4d5c56;--acc:#24594a;--on:#fff;--soft:#dce9e2;--rose:#ecd3ce;--line:#d5ddd7;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111a17;--card:#1a2521;--ink:#e8efeb;--mute:#a9bab3;--acc:#93cdb8;--on:#0d201a;--soft:#243a32;--rose:#4a322f;--line:#2e3d37;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#111a17;--card:#1a2521;--ink:#e8efeb;--mute:#a9bab3;--acc:#93cdb8;--on:#0d201a;--soft:#243a32;--rose:#4a322f;--line:#2e3d37;color-scheme:dark}
+*,*:before,*:after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:24px}
+h3{font-size:1.3rem;margin-bottom:8px}
+p{color:var(--mute);max-width:62ch}
+a{color:inherit}
+.w{width:min(1100px,100% - 40px);margin:auto}
+section{padding:80px 0}
+svg.lucide{width:20px;height:20px;flex:none;stroke-width:1.8}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:10}
+#bar{position:absolute;bottom:-1px;left:0;height:2px;width:100%;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.nav{display:flex;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font-weight:700;text-decoration:none;font-size:1.2rem}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:500;transition:background .2s}
+nav a:hover{background:var(--soft)}
+nav a[aria-current]{background:var(--acc);color:var(--on)}
+#menu{display:none;background:none;border:0;color:var(--ink);width:48px;height:48px;border-radius:14px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:99px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -10px var(--acc)}
+.btn:active{transform:scale(.97)}
+.alt{background:transparent;color:var(--acc)}
+.btn:disabled{opacity:.6;cursor:default;transform:none;box-shadow:none}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero{position:relative;display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;min-height:calc(100svh - 70px);padding:48px 0}
+h1{font-size:clamp(2.7rem,7.5vw,5.4rem);letter-spacing:-.025em;margin:16px 0 20px}
+.name{font-weight:600;color:var(--acc);font-size:1.15rem}
+.photo{position:relative;width:min(380px,78vw);aspect-ratio:1;margin:auto;animation:float 7s ease-in-out infinite}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--card);outline:1px solid var(--line)}
+.photo:before{content:"";position:absolute;inset:-18px;border-radius:50%;border:2px dashed var(--acc);opacity:.45;animation:spin 60s linear infinite}
+.chip{position:absolute;bottom:14px;left:-6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:8px;font-weight:600;font-size:.95rem}
+.shape{position:absolute;z-index:-1;background:var(--rose);opacity:.6;animation:float 14s ease-in-out infinite}
+.s1{width:170px;height:170px;border-radius:38px;right:0;top:8%;rotate:18deg}
+.s2{width:90px;height:90px;border-radius:50%;left:48%;bottom:8%;background:var(--soft);animation-delay:-6s}
+.scroll{position:absolute;bottom:10px;left:0;display:flex;gap:6px;font-size:.9rem;color:var(--mute);text-decoration:none}
+.scroll svg{animation:float 2.5s ease-in-out infinite}
+@keyframes float{50%{translate:0 -9px}}
+@keyframes spin{to{rotate:360deg}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.two p+p{margin-top:16px}
+ul{list-style:none}
+.list li{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.list svg{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags li{background:var(--soft);border-radius:8px;padding:4px 12px;font-size:.95rem;font-weight:500}
+.proj{display:flex;flex-direction:column;padding:0;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.proj:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 18px 30px -22px var(--ink)}
+.cover{height:170px;background:var(--soft);display:grid;place-items:end center;overflow:hidden}
+.proj:nth-child(even) .cover{background:var(--rose)}
+.phone{width:112px;height:140px;background:var(--card);border:5px solid var(--ink);border-bottom:0;border-radius:22px 22px 0 0;display:flex;flex-direction:column;align-items:center;gap:9px;padding-top:22px;transition:translate .3s}
+.phone svg.lucide{width:38px;height:38px;color:var(--acc)}
+.phone i{width:66px;height:7px;border-radius:9px;background:var(--line)}
+.phone i+i{width:44px}
+.web{width:200px;height:128px;border-radius:14px 14px 0 0}
+.proj:hover .phone{translate:0 -8px}
+.body{padding:22px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.cat{color:var(--acc);font-weight:600;font-size:.92rem}
+.body .btn{margin-top:auto;min-height:44px;font-size:.92rem}
+.school{display:flex;gap:20px;align-items:flex-start}
+.school>svg.lucide{width:44px;height:44px;color:var(--acc)}
+.values{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));margin-bottom:28px}
+.values li{display:flex;gap:12px;background:var(--card);border-radius:14px;padding:18px;border:1px solid var(--line)}
+.values svg{color:var(--acc);margin-top:3px}
+.goal,.contact{background:var(--acc);color:var(--on);border-radius:28px;padding:clamp(24px,5vw,48px)}
+.goal p,.contact p{color:var(--on)}
+.contact{background:var(--soft);color:var(--ink)}
+.contact p{color:var(--mute)}
+.links{display:grid;gap:10px}
+.links a,.links span{display:flex;gap:14px;align-items:center;background:var(--card);padding:16px;border-radius:14px;text-decoration:none;overflow-wrap:anywhere;transition:translate .2s}
+.links a:hover{translate:4px 0}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute)}
+.js .rv{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s}
+.js .rv.in{opacity:1;translate:none}
+@media(max-width:860px){
+#menu{display:grid;place-items:center}
+nav{position:absolute;left:12px;right:12px;top:76px;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;opacity:0;visibility:hidden;translate:0 -10px;transition:.25s;max-height:75svh;overflow:auto}
+nav.open{opacity:1;visibility:visible;translate:none}
+nav a{padding:12px 16px}
+.hero,.two{grid-template-columns:1fr}
+.hero{text-align:left;padding:40px 0 64px}
+.photo{order:-1;width:min(270px,66vw)}
+section{padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="#inicio">Mateus Augusto</a>
+<button id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="links"><i data-lucide="menu"></i></button>
+<nav id="links" aria-label="Principal"><a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#objetivo">Objetivo</a><a href="#contato">Contato</a></nav>
+</div><div id="bar"></div></header>
+<main>
+<div class="w hero" id="inicio">
+<div class="shape s1"></div><div class="shape s2"></div>
+<div>
+<p class="name">Mateus Augusto de Melo</p>
+<h1>Meu futuro é escrito em código.</h1>
+<p>Sou estudante de Desenvolvimento de Sistemas. Gosto de tecnologia, aprendo colocando a mão na massa e quero transformar ideias em projetos úteis.</p>
+<div class="row"><a class="btn" href="#projetos"><i data-lucide="folder-code"></i>Ver projetos</a><a class="btn alt" href="#contato"><i data-lucide="send"></i>Falar comigo</a></div>
+</div>
+<div class="photo"><img src="image1.png" alt="Foto de Mateus Augusto de Melo" width="640" height="640"><div class="chip"><i data-lucide="code-xml"></i>Dev em formação</div></div>
+<a class="scroll" href="#sobre"><i data-lucide="arrow-down"></i>Role para conhecer</a>
+</div>
+
+<section id="sobre"><div class="w two rv">
+<div><h2>Sobre mim</h2>
+<p>Sou curioso e gosto de entender o que acontece por trás da tela: como um sistema funciona, por que um erro aparece e o que dá para melhorar.</p>
+<p>Estudo no ensino técnico e levo o que aprendo para projetos próprios. Cada um é uma chance de testar, errar, pesquisar e evoluir como desenvolvedor, de preferência trocando ideias com outras pessoas.</p></div>
+<ul class="list">
+<li><i data-lucide="layers"></i>Sistemas e projetos digitais</li>
+<li><i data-lucide="binary"></i>Programação e lógica</li>
+<li><i data-lucide="smartphone"></i>Aplicativos Android</li>
+<li><i data-lucide="sparkles"></i>Inteligência artificial e ferramentas digitais</li>
+<li><i data-lucide="pen-tool"></i>Interfaces, experiência do usuário e design de produtos</li>
+<li><i data-lucide="globe"></i>Sites para pequenos negócios</li>
+<li><i data-lucide="workflow"></i>Automação e novas tecnologias</li>
+<li><i data-lucide="users"></i>Aprendizado contínuo, problemas e trabalho em equipe</li>
+</ul></div></section>
+
+<section id="habilidades"><div class="w rv"><h2>Habilidades e tecnologias</h2>
+<p>Conhecimentos que venho desenvolvendo nos estudos e na prática de projetos.</p>
+<div class="grid" id="skills" style="margin-top:28px"></div></div></section>
+
+<section id="projetos"><div class="w"><h2>Projetos</h2>
+<p style="margin-bottom:28px">Trabalhos pessoais, experimentais ou em desenvolvimento. As imagens são ilustrativas.</p>
+<div class="grid" id="proj"></div></div></section>
+
+<section id="formacao"><div class="w rv"><h2>Formação acadêmica</h2>
+<div class="box school"><i data-lucide="graduation-cap"></i><div><h3>Ensino Médio Técnico em Desenvolvimento de Sistemas</h3><p>ETE Luiz Alves Lacerda, Cabo de Santo Agostinho, Pernambuco</p><p><strong>Em andamento</strong></p></div></div></div></section>
+
+<section id="objetivo"><div class="w rv"><h2>Valores e objetivo</h2>
+<ul class="grid values">
+<li><i data-lucide="search"></i>Curiosidade para aprender coisas novas</li>
+<li><i data-lucide="calendar-check"></i>Compromisso com tarefas e prazos</li>
+<li><i data-lucide="list-checks"></i>Organização e atenção aos detalhes</li>
+<li><i data-lucide="message-circle"></i>Vontade de colaborar e receber feedback</li>
+<li><i data-lucide="puzzle"></i>Persistência para investigar e resolver problemas</li>
+<li><i data-lucide="trending-up"></i>Vontade de crescer profissionalmente</li>
+</ul>
+<div class="goal"><h3>Procuro minha primeira oportunidade em tecnologia</h3><p>Busco uma vaga como Jovem Aprendiz, estágio ou outra oportunidade compatível com a minha formação. Quero aprender com profissionais experientes, contribuir com a equipe e desenvolver minhas habilidades na prática.</p></div></div></section>
+
+<section id="contato"><div class="w contact two rv">
+<div><h2>Vamos conversar?</h2><p>Se você tem uma oportunidade ou quer saber mais sobre meus projetos, me envie uma mensagem.</p>
+<div class="row"><a class="btn" href="mailto:mateus.amelo@aluno.educacao.pe.gov.br"><i data-lucide="mail"></i>Enviar e-mail</a><button class="btn alt" id="copy"><i data-lucide="copy"></i><span>Copiar e-mail</span></button></div></div>
+<div class="links">
+<a href="mailto:mateus.amelo@aluno.educacao.pe.gov.br"><i data-lucide="mail"></i>mateus.amelo@aluno.educacao.pe.gov.br</a>
+<a href="https://www.linkedin.com/in/mateus-augusto-de-melo-8baab8457" target="_blank" rel="noopener"><i data-lucide="linkedin"></i>LinkedIn</a>
+<a href="https://github.com/mateusaug1" target="_blank" rel="noopener"><i data-lucide="github"></i>GitHub</a>
+<span><i data-lucide="map-pin"></i>Cabo de Santo Agostinho, Pernambuco, Brasil</span>
+</div></div></section>
+</main>
+<footer><div class="w">Mateus Augusto de Melo, <span id="ano">2026</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const skills=[['code-xml','Programação',['Python','Kotlin','Portugol','Lógica de programação']],
+['smartphone','Apps e web',['Android','React','Vite','APIs e integração de serviços']],
+['database','Dados e backend',['SQL','SQLite','Banco de dados','Firebase','Supabase']],
+['pen-tool','Ferramentas e design',['Git','GitHub','Interfaces','Experiência do usuário']]];
+$('#skills').innerHTML=skills.map(([i,t,l])=>`<div class="box"><h3><i data-lucide="${i}"></i> ${t}</h3><ul class="tags">${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+/* PARA ADICIONAR LINKS: cole o endereço nas aspas vazias de cada projeto */
+const projetos=[
+['AugMusic','App Android','music','Player de músicas locais, feito como projeto pessoal. Explora reprodução de áudio, biblioteca musical, notificações, controles de mídia e busca de videoclipes.',['Android','YouTube Data API'],''],
+['VoiceDub','App Android','mic','Gravação de voz e exportação de áudio, com uma experiência simples e atenção à qualidade e às opções de áudio.',['Android','Áudio'],''],
+['Augustos Developers','Iniciativa web','store','Criação de sites para pequenos negócios e profissionais locais, com serviços, fotos, contato e acesso rápido ao WhatsApp.',['Web','WhatsApp'],''],
+['WYBE','Em planejamento','boxes','Produto digital em desenvolvimento, pensado para uma experiência moderna e integração com serviços de backend.',['Backend'],''],
+['DEEST IA','Experimental','brain-circuit','Experimento em andamento com inteligência artificial e ferramentas digitais.',['Inteligência artificial'],''],
+['WPhoto','Estudo Android','image','Projeto pessoal de estudo e desenvolvimento de uma experiência de aplicativo para Android.',['Android'],''],
+['DS Finance','Conceito','wallet','Conceito de aplicação para organização financeira, explorando uma interface clara e recursos digitais.',['Interface'],'']];
+$('#proj').innerHTML=projetos.map(([n,c,i,d,t,l])=>`<article class="box proj rv"><div class="cover" aria-hidden="true"><div class="phone ${c.includes('web')?'web':''}"><i data-lucide="${i}"></i><i></i><i></i></div></div><div class="body"><span class="cat">${c}</span><h3>${n}</h3><p>${d}</p><ul class="tags">${t.map(x=>`<li>${x}</li>`).join('')}</ul>${l?`<a class="btn alt" href="${l}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Abrir projeto</a>`:`<button class="btn alt" disabled><i data-lucide="hammer"></i>Em desenvolvimento</button>`}</div></article>`).join('');
+
+const icons=()=>window.lucide&&lucide.createIcons();icons();
+$('#ano').textContent=new Date().getFullYear();
+const nav=$('#links'),menu=$('#menu');
+function toggle(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');menu.innerHTML=`<i data-lucide="${o?'x':'menu'}"></i>`;icons()}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.closest('a'))toggle(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+function spy(){const h=document.documentElement,max=h.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${max?scrollY/max:0})`;
+let cur='';document.querySelectorAll('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
+if(max-scrollY<4)cur='contato';
+nav.querySelectorAll('a').forEach(a=>a.hash==='#'+cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+addEventListener('scroll',spy,{passive:true});spy();
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+$('#copy').onclick=async e=>{const s=e.currentTarget.querySelector('span');try{await navigator.clipboard.writeText('mateus.amelo@aluno.educacao.pe.gov.br');s.textContent='E-mail copiado'}catch{s.textContent='Copie o e-mail ao lado'}};
+</script>
+</body>
+</html>
